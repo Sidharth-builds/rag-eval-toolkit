@@ -1,0 +1,14 @@
+Q1: What is the most heavily used network-based application in virtually all distributed environments?
+A1: Electronic mail.
+
+Q2: Why is MIME used?
+A2: To address some problems and limitations of using SMTP (or another mail transfer protocol) and RFC 822 for email.
+
+Q3: What year was MIME introduced?
+A3: The notes don't say.
+
+Q4: Heyy, which network app do people use the most in pretty much all distributed environments?
+A4: Electronic mail.
+
+Q5: What does MIME try to improve in the most heavily used network application?
+A5: It addresses some problems and limitations of using SMTP (or another mail transfer protocol) and RFC 822 for email.

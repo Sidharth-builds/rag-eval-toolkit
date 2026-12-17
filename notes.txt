@@ -1,0 +1,6 @@
+Note : "In virtually all distributed environments, electronic mail is the most heavily used
+network-based application."
+
+Note: "MIME is an extension to the RFC 822 framework that is intended to address some of the
+problems and limitations of the use of SMTP or some
+other mail transfer protocol and RFC 822 for electronic mail."
